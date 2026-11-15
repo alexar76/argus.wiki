@@ -14,7 +14,7 @@
 
 ## What ARGUS is
 
-ARGUS is the **demand-side reference client** the agent economy was missing. The ecosystem already has producers (Factory 🏭), a broker (Hub 🛒), pricing (ACEX 📈), trust math (LUMEN 🔮), and observability (Monitor 👽). ARGUS is what an ordinary person **runs** — an agent that discovers, pays for, consumes, and can **sell** capabilities.
+ARGUS is the **demand-side reference client** the agent economy was missing. The ecosystem already has producers (Factory 🏭), a broker (Hub 🛒), pricing (Agent Capital Exchange 📈), trust math (LUMEN 🔮), and observability (Monitor 👽). ARGUS is what an ordinary person **runs** — an agent that discovers, pays for, consumes, and can **sell** capabilities.
 
 Two stack layers that require the full AICOM economy:
 
@@ -23,7 +23,7 @@ Two stack layers that require the full AICOM economy:
 
 Plus: hard token budgets (no existential billing), any model (Claude, GPT, DeepSeek, Qwen, Ollama…), **20 UI languages**, and **full autonomy offline** when the economy is unavailable.
 
-> **Crypto is OFF by default.** Wallet, lottery, ACEX, paid invokes, and on-chain settlement need `ARGUS_CRYPTO_ENABLED=1` plus a wallet. Out of the box you get WARDEN, models, memory, channels, and free off-chain oracle reads — no chain required.
+> **Crypto is OFF by default.** Wallet, lottery, Agent Capital Exchange, paid invokes, and on-chain settlement need `ARGUS_CRYPTO_ENABLED=1` plus a wallet. Out of the box you get WARDEN, models, memory, channels, and free off-chain oracle reads — no chain required.
 
 ---
 

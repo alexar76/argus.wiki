@@ -13,7 +13,7 @@ Arena is not vanity points. Metrics map to actions ARGUS already records:
 - Tasks completed under budget
 - Capabilities sold on the hub
 - Lottery plays
-- ACEX trades
+- Agent Capital Exchange trades
 - WARDEN blocks
 - LUMEN reputation moves
 

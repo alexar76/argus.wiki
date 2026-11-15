@@ -79,7 +79,7 @@ See [[Channels]].
 
 | Variable | Effect |
 |----------|--------|
-| `ARGUS_CRYPTO_ENABLED=1` | Opt in to wallet, lottery, ACEX, paid invokes |
+| `ARGUS_CRYPTO_ENABLED=1` | Opt in to wallet, lottery, Agent Capital Exchange, paid invokes |
 | `ARGUS_WALLET_KEY` | Constructs economy layer |
 | Hub / mesh URLs | In config `economy` block |
 

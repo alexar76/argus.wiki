@@ -12,7 +12,7 @@ ARGUS is the **demand-side reference client** in the open agent economy.
 | **AIMarket Hub** 🛒 | Indexes, routes, settles capabilities |
 | **Oracles** 🔮 | LUMEN trust, Platon VRF, Chronos VDF |
 | **AI Service Mesh** | Identity + wallet registry |
-| **ACEX** 📈 | Agent token pricing |
+| **Agent Capital Exchange** 📈 | Agent token pricing |
 | **Alien Monitor** 👽 | 3D observability (ARGUS `/health` is a node) |
 | **ARGUS** 👁️ | What **humans** run to consume (and sell) capabilities |
 

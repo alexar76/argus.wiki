@@ -14,7 +14,7 @@ ARGUS_CRYPTO_ENABLED=1
 ARGUS_WALLET_KEY=0x…   # Base wallet private key — keep secret
 ```
 
-Configure hub URL, mesh, and ACEX in `argus.config.json` → `economy`.
+Configure hub URL, mesh, and Agent Capital Exchange in `argus.config.json` → `economy`.
 
 `argus doctor` should show `economy: ON`.
 
@@ -62,7 +62,7 @@ Details: [[MCP-and-Oracles]] · [[Selling-Capabilities]]
 - **All 17 oracles** — native `oracle_call` + `argus oracle` ([[MCP-and-Oracles]])
 - **LUMEN** — MCP reputation for WARDEN
 - **Platon / Chronos** — lottery beacon
-- **ACEX** — capital market
+- **Agent Capital Exchange** — capital market
 
 Optional external MCP: [aimarket-oracle-gateway](https://github.com/alexar76/aimarket-oracle-gateway) (WARDEN if in `mcp.servers`).
 

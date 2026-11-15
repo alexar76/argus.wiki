@@ -4,7 +4,7 @@ ARGUS has **three tool surfaces** — do not mix them up:
 
 | Surface | What | WARDEN? |
 |---------|------|---------|
-| **Native tools** | 17 oracles, Hub, lottery, ACEX | No — first-party |
+| **Native tools** | 17 oracles, Hub, lottery, Agent Capital Exchange | No — first-party |
 | **Third-party MCP** | Filesystem, browser, oracle-gateway, … | **Yes** |
 | **ARGUS as MCP** | `argus mcp` → `argus_ask` for other agents | You are the server |
 
